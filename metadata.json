@@ -1,0 +1,5 @@
+{
+  "name": "The Cut Gaithersburg",
+  "description": "Ultra-modern barbershop experience in Gaithersburg, MD. Precision cuts, luxury grooming, and a sleek atmosphere.",
+  "requestFramePermissions": ["camera"]
+}
